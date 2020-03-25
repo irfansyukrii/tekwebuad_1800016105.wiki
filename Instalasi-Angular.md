@@ -12,3 +12,7 @@
 ## hasilnya adalah seperti ini apabila kita ketik pada pecarian di browser localhost4200
 
 ![](https://user-images.githubusercontent.com/62322848/77497079-aaf27980-6e09-11ea-93de-8208d5981450.PNG)
+
+
+***
+![](https://user-images.githubusercontent.com/62322848/77502431-193e3880-6e18-11ea-97bc-a7e865ef6f52.PNG)
