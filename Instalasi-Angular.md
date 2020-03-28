@@ -13,7 +13,7 @@
 ![](https://user-images.githubusercontent.com/62322848/77497081-ab8b1000-6e09-11ea-9820-939ba2cced1f.png)
 
 * Kemudian kita akan membuat project angular dengan cara ketikan **ng new namafolder**
-seperti berikut 
+seperti berikut   
 
 ![](https://user-images.githubusercontent.com/62322848/77507514-d2573f80-6e25-11ea-8ef3-d9fffad80de5.PNG)
 * kemudian pilih stylesheet format yang akan digunakan lalu kita tunggu sampai proses instalasi selesai
