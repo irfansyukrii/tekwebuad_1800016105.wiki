@@ -46,7 +46,7 @@ seperti gambar berikut
 dan kita akan menambahkan tombol atau perintah untuk kembali, cara adalah dengan mengetikkan seperti pada gambar berikut
 
 
-ganti)
+![](https://user-images.githubusercontent.com/62322848/78122760-63867180-7437-11ea-88a5-f09d946a69f7.png)
 
 
 maka hasilnya pada localhost4200 akan seperti berikut
