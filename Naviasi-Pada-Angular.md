@@ -11,7 +11,7 @@ kemudian kita akan membuka gitbash pada folder repository kita seperti berikut
 
 ![](https://user-images.githubusercontent.com/62322848/78118855-c8d76400-7431-11ea-8aad-bb8e556b6b73.png)
 
-kemudia ketikan 
+kemudian ketikan 
 **ng generate componen pages/pratikum1**
 **ng generate componen pages/pratikum2**
 **ng generate componen pages/pratikum3**
@@ -22,7 +22,7 @@ seperti berikut
 
 
 kemudian kita buka file app.component.ts pada penyimpanan **C:\Users\ASUS\tekweb1800016105\src\app** tergantung penyimpanan kita masing-masing
-dan kita copy 
+dan kita copy > 
 import { Pratikum1Component } from './pages/pratikum1/pratikum1.component';
 import { Pratikum2Component } from './pages/pratikum2/pratikum2.component';
 import { Pratikum3Component } from './pages/pratikum3/pratikum3.component';
@@ -42,6 +42,13 @@ seperti gambar berikut
 
 ![](https://user-images.githubusercontent.com/62322848/78118899-d4c32600-7431-11ea-8f60-fef110e51852.png)
 
+
+dan kita akan menambahkan tombol atau perintah untuk kembali, cara adalah dengan mengetikkan seperti pada gambar berikut
+
+
+ganti)
+
+
 maka hasilnya pada localhost4200 akan seperti berikut
 
 ![](https://user-images.githubusercontent.com/62322848/78118909-d987da00-7431-11ea-9ead-62658ac02384.png)
@@ -59,6 +66,7 @@ apabila kita klik praktikum 3 tampilannya
 ![](https://user-images.githubusercontent.com/62322848/78120452-2d93be00-7434-11ea-9a3d-cade3f14b558.png)
 apabila kita klik back maka akan kembali ke awal
 
+![](https://user-images.githubusercontent.com/62322848/78121526-afd0b200-7435-11ea-887b-aa1c38d6edb6.png)
 
 
 sekian dulu pada pertemuan kali ini dadaah
