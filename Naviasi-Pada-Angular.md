@@ -18,6 +18,7 @@ kemudia ketikan
 karna kita akan melakukan navigasi pada 3 path
 seperti berikut
 
+![](https://user-images.githubusercontent.com/62322848/78120459-308eae80-7434-11ea-80d7-88bd10d55aae.png)
 
 
 kemudian kita buka file app.component.ts pada penyimpanan **C:\Users\ASUS\tekweb1800016105\src\app** tergantung penyimpanan kita masing-masing
@@ -51,11 +52,11 @@ apabila kita klik praktikum 1 tampilannya
 
 apabila kita klik praktikum 2 tampilannya
 
-
+![](https://user-images.githubusercontent.com/62322848/78120443-2967a080-7434-11ea-9db3-cc553fa296a5.png)
 
 apabila kita klik praktikum 3 tampilannya
 
-10
+![](https://user-images.githubusercontent.com/62322848/78120452-2d93be00-7434-11ea-9a3d-cade3f14b558.png)
 
 
 sekian dulu pada pertemuan kali ini dadaah
