@@ -57,6 +57,8 @@ apabila kita klik praktikum 2 tampilannya
 apabila kita klik praktikum 3 tampilannya
 
 ![](https://user-images.githubusercontent.com/62322848/78120452-2d93be00-7434-11ea-9a3d-cade3f14b558.png)
+apabila kita klik back maka akan kembali ke awal
+
 
 
 sekian dulu pada pertemuan kali ini dadaah
