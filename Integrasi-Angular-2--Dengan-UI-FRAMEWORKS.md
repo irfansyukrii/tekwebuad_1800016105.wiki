@@ -25,7 +25,7 @@ tunggu sampai selesai dan jika telah selesai akan muncul seperti ini
 
 selanjutnya, kita akan mendownload file css bootsrap agar kita bisa memasang stylesheet yang dimiliki oleh bootstrap
 dengan cara yang sama seperti sebelumnya searching di google dengan katakunci bootstrap 4 kemudian setelah masuk pada halamannya klik download
-untuk lebih gampang klik [Disini](https://getbootstrap.com/)
+untuk lebih gampang  [klik Disini](https://getbootstrap.com/)
 
 6
 
@@ -37,7 +37,7 @@ selanjutnya file css tersebut akan kita include-kan kedalam aplikasi kita dengan
 
 8
 
-selanjutnya navigasi yang berada aplikasi kita ini, akan kita piindahkan ke navbar dengan cara kita copy codingan yang berada pada halaman ==> [https://getbootstrap.com/docs/4.0/components/navbar/](klik disini)
+selanjutnya navigasi yang berada aplikasi kita ini, akan kita piindahkan ke navbar dengan cara kita copy codingan yang berada pada halaman ==> [klik disini](https://getbootstrap.com/docs/4.0/components/navbar/)
 
 9
 
